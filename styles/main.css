@@ -1,0 +1,321 @@
+.section--intro {
+    height: 100vh;
+    width: 100vw;
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section--intro h1,
+.section--intro h2,
+.section--intro p {
+    animation: showIn 3s;
+}
+
+@keyframes showIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    } 
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#services {
+    position: relative;
+    padding: 150px 0;
+}
+
+#services .section__image {
+    margin-bottom: 32px;
+}
+
+#services .section__image img{
+    width: 100%;
+}
+
+.intro-bg {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('../images/clients-bg.jpg') no-repeat center;
+}
+
+.section--intro .container h1,
+.section--intro .container h2,
+.section--intro .container p {
+    z-index: 2;
+    text-align: center;
+}
+
+.section--intro .container h1 {
+    font-size: 56px;
+    color: #0da856;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.section--intro .container h2 {
+    font-size: 32px;
+    color: black;
+    font-weight: bold;
+    margin-bottom: 64px;
+}
+
+.section--intro .container p {
+    font-size: 24px;
+    color: black;
+    font-style: italic;
+}
+
+.section__benefits {
+    background-image: linear-gradient(to bottom, #fff, #0da856, #fff);
+    position: relative;
+    padding: 150px 0!important;
+}
+
+.benefits__list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 24px;
+    margin: 64px 0;
+}
+
+.benefits__item {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.benefits__item div {
+    height: 200px;
+    width: 200px;
+    background: white;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    margin-bottom: 16px;
+}
+
+.benefits__item div img{
+    display: block;
+    max-width: 100%;
+}
+
+.benefits__item span {
+    display: block;
+    text-align: center;
+    color: black;
+    font-weight: bold;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+
+.main--services-page {
+    background-color: #fff;
+    height: 100%;
+    animation: show 3s;
+}
+
+.section--services-page {
+    padding: 150px 0!important;
+}
+
+.section--services-page h1 {
+    font-size: 32px;
+    color: black;
+    font-weight: bold;
+    margin-bottom: 64px;
+    text-align: center;
+}
+
+.section__clients {
+    padding: 120px 0 0 0!important;
+    animation: show 3s;
+}
+
+.section__clients {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.section__clients .section__image {
+    margin-top: 32px;
+}
+
+.section__clients .section__image img {
+    width: 100%;
+}
+
+.section__clients {
+    padding-top: 120px!important;
+}
+
+.clients-bg {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    filter: blur(5px);
+    background: url('../images/clients-bg.jpg') no-repeat center;
+    background-size: cover;
+}
+
+.clients__list {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.clients__list li{
+    font-size: 16px;
+    margin-bottom: 16px;
+    text-align: start;
+}
+
+.marquee {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 64px;
+    counter-reset: item;
+    flex-wrap: wrap;
+    white-space: nowrap; 
+    margin-top: 50px;
+}
+
+.marquee img {
+    display: block;
+    max-height: 150px;
+    height: 50px;
+}
+
+
+#grid {
+    position: relative;
+    width: 60%;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.clear:after {
+    content: "";
+    display: block;
+    clear: both;
+}
+#grid li {
+    list-style-type: none;
+    position: relative;
+    float: left;
+    width: 27.85714285714286%;
+    padding: 0 0 32.16760145166612% 0;
+    -o-transform: rotate(-60deg) skewY(30deg);
+    -moz-transform: rotate(-60deg) skewY(30deg);
+    -webkit-transform: rotate(-60deg) skewY(30deg);
+    -ms-transform: rotate(-60deg) skewY(30deg);
+    transform: rotate(-60deg) skewY(30deg);
+    background: fd005f;
+    visibility: hidden;
+    overflow: hidden;
+}
+#grid li .hexagon {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #42bd6b;
+    -o-transform: skewY(-30deg) rotate(60deg);
+    -moz-transform: skewY(-30deg) rotate(60deg);
+    -webkit-transform: skewY(-30deg) rotate(60deg);
+    -ms-transform: skewY(-30deg) rotate(60deg);
+    transform: skewY(-30deg) rotate(60deg);
+}
+#grid li * {
+    visibility: visible;
+}
+#grid li:nth-child(3n+2) {
+  margin: 0 1%;
+}
+#grid li:nth-child(6n+4), #grid li:nth-child(6n+5), #grid li:nth-child(6n+6) {
+    margin-top: -6.9285714285%;
+    margin-bottom: -6.9285714285%;
+    -o-transform: translateX(50%) rotate(-60deg) skewY(30deg);
+    -moz-transform: translateX(50%) rotate(-60deg) skewY(30deg);
+    -webkit-transform: translateX(50%) rotate(-60deg) skewY(30deg);
+    -ms-transform: translateX(50%) rotate(-60deg) skewY(30deg);
+    transform: translateX(50%) rotate(-60deg) skewY(30deg);
+}
+#grid li:nth-child(6n+4) { 
+    margin-left: 0.5%;
+}
+
+@keyframes marquee {
+    0% {
+        transform: translateX(30%);
+    }
+    100% {
+        transform: translateX(-320%); 
+    }
+}
+
+@media (min-width: 576px) {
+    .intro-bg {
+        background-size: cover;
+    }
+}
+
+@media (min-width: 992px) {
+    .section--intro .container {
+        max-width: 870px;
+    }
+
+    #services,
+    .section__clients {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 32px;
+        height: 100vh;
+    }
+
+    #services{
+        flex-direction: row-reverse;
+    }
+
+    #services .section__image {
+        margin-bottom: 0;
+    }
+
+    .section__desc,
+    .section__image {
+        width: 50%;
+    }
+
+    .section--services-page h1 {
+        margin-bottom: 32px;
+    }
+
+    .benefits__list {
+        flex-direction: row;
+    }
+}

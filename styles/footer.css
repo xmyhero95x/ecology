@@ -1,0 +1,51 @@
+.footer {
+    background-color: #1b1c1b;
+    color: #fff;
+    padding: 64px 0;
+}
+
+.footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.footer h3,
+.footer a {
+    color: #fff;
+}
+
+.footer h3,
+.footer a {
+    margin-bottom: 32px;
+}
+
+.footer a {
+    font-size: 16px;
+}
+
+.contacts__list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo-footer {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.logo-footer__img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 16px;
+}
+
+.logo-footer__name {
+    width: 183px;
+}

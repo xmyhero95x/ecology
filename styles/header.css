@@ -1,0 +1,146 @@
+.header {
+    background: #fff;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    padding: 16px 0;
+    z-index: 50;
+}
+
+.header__wrapper {
+    background: #0da856;
+}
+.header__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    height: 50px;
+}
+
+.logo img {
+    height: 50px;
+    animation: show 3s;
+}
+
+.logo {
+    background: #fff;
+    height: 70px;
+    width: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    position: absolute;
+    top: -12px;
+    left: 0;
+}
+
+.logo__name {
+    width: 182px;
+    position: absolute;
+    left: 80px;
+}
+
+.burger {
+    position: absolute;
+    right: 0;
+    top: 4px;
+}
+
+.navigation {
+    position: absolute;
+    top: -16px;
+    left: -16px;
+    z-index: 2;
+    background: #0da856;
+    width: calc(100% + 32px);
+    height: 100vh;
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+.open .navigation {
+    opacity: 1;
+    pointer-events: all;
+    transition: 0.3s;
+}
+
+.navigation__list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    justify-content: center;
+    align-items: center;
+    animation: show 3s;         
+}
+
+@keyframes show {
+    from {opacity: 0;} to {opacity: 1;}
+}
+
+.navigation__item a {
+    font-size: 40px;
+    color: #fff;
+    display: block;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.close {
+    position: absolute;
+    right: 16px;
+    top: 16px;
+}
+
+.close img {
+    width: 50px;
+}
+
+@media (min-width: 992px) {
+    .logo__name {
+        left: 95px;
+    }
+
+    .logo img {
+        height: 60px;
+    }
+
+    .navigation {
+        all: unset;
+        position: absolute;
+        right: 0;
+    }
+
+    .navigation__list {
+        color: black;
+        flex-direction: row;
+    }
+
+    .navigation__item a {
+        /* color: grey; */
+        color: #fff;
+        font-weight: bold;
+        font-size: 18px;
+        transition: 0.3s;
+    }
+
+    .navigation__item a:hover {
+        color: #c0e01f;
+    }
+
+    .header__inner {
+        height: 60px;
+    }
+
+    .logo {
+        height: 80px;
+        width: 80px;
+    }
+}

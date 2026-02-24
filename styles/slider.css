@@ -1,0 +1,39 @@
+.swiper {
+    height: 600px;
+    width: 90vw;
+    margin-top: 64px;
+}
+
+@media (min-width: 1200px) {
+    .swiper {
+        height: 630px;
+    }
+
+    .slider__img img {
+        max-height: 700px;
+    }
+}
+
+@media (min-width: 1440px) {
+    .swiper {
+        width: auto;
+        height: 600px;
+    }
+}
+
+.slider__img {
+    text-align: center;
+}
+
+.slider__img img {
+    max-width: 100%;
+}
+
+.swiper-button-next, .swiper-button-prev {
+    top: 95%;
+    color: #0da856;
+}
+
+.swiper-pagination {
+    font-size: 20px;
+}
